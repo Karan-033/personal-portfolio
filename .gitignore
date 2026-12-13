@@ -1,0 +1,20 @@
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Frontend
+node_modules/
+dist/
+
+# Backend
+target/
+*.class
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
